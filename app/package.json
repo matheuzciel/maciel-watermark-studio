@@ -1,0 +1,10 @@
+{
+  "author": "Maciel",
+  "description": "Programa brasileiro para aplicar marca d'água em fotos e vídeos, com processamento 100% local.",
+  "main": "main.js",
+  "name": "maciel-watermark-studio",
+  "private": true,
+  "productName": "Maciel Watermark Studio",
+  "version": "1.1.0",
+  "license": "GPL-3.0-or-later"
+}

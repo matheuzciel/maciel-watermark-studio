@@ -1,0 +1,98 @@
+﻿TERMOS DE SERVIÇO
+Maciel Watermark Studio — versão 1.1.0
+Programa brasileiro, desenvolvido por Maciel.
+Data de vigência: 21 de dezembro de 2026.
+
+Estes Termos tratam do uso do Maciel Watermark Studio ("Programa").
+O código do Programa é software livre, licenciado sob a GNU GPL
+(veja a seção 2). Ao utilizar o Programa, você concorda com estes
+Termos, sem prejuízo dos direitos que a GPL lhe garante.
+
+1. O PROGRAMA
+O Maciel Watermark Studio é um programa brasileiro de aplicação de
+marca d'água em fotos e vídeos, desenvolvido por Maciel. Ele funciona
+inteiramente no seu computador, sem necessidade de conexão com a
+internet para processar seus arquivos.
+
+2. LICENÇA LIVRE (GNU GPL)
+O Programa é software livre, licenciado sob a GNU General Public
+License, versão 3 ou (a seu critério) qualquer versão posterior
+(GPL-3.0-or-later). Nos termos dessa licença, você pode usar,
+estudar, copiar, modificar e redistribuir o Programa, inclusive para
+fins comerciais; versões modificadas que você distribuir também
+devem ser licenciadas sob a GPL, com o código-fonte disponível. O
+texto completo da licença acompanha o Programa no arquivo
+LICENSE.txt (arquivo LICENSE no repositório do projeto).
+
+Nada nestes Termos restringe os direitos concedidos pela GPL. Em
+caso de conflito entre estes Termos e a GPL quanto ao código do
+Programa, prevalece a GPL.
+
+Componentes de terceiros incluídos no Programa (como Electron,
+Chromium e Mediabunny) são distribuídos sob suas próprias licenças,
+cujos avisos acompanham o Programa.
+
+3. SEUS ARQUIVOS E SUA PRIVACIDADE (LGPD)
+Suas fotos, vídeos e demais arquivos continuam sendo exclusivamente
+seus. Todo o processamento é feito 100% localmente, no seu próprio
+computador: o Programa não coleta, não envia, não armazena em
+servidores e não compartilha seus arquivos nem seus dados pessoais,
+em conformidade com a Lei Geral de Proteção de Dados Pessoais
+(Lei nº 13.709/2018 — LGPD). A interface pode carregar fontes do
+Google Fonts quando há conexão com a internet; sem conexão, usa
+fontes do sistema.
+
+4. RESPONSABILIDADE PELO CONTEÚDO
+Você é o único responsável pelo conteúdo que processa com o Programa.
+Ao utilizá-lo, você declara que possui os direitos necessários e,
+quando aplicável, o consentimento das pessoas retratadas para usar,
+editar e divulgar as fotos e os vídeos processados. O desenvolvedor
+não tem acesso ao seu conteúdo e não se responsabiliza pelo uso que
+você fizer dos arquivos gerados.
+
+5. USO EM CONFORMIDADE COM A LEI
+Você é responsável por utilizar o Programa em conformidade com a
+legislação aplicável, incluindo direitos autorais e de imagem de
+terceiros e a proteção da privacidade e da intimidade de qualquer
+pessoa. O uso ilícito do Programa é de sua exclusiva
+responsabilidade.
+
+6. NOME E IDENTIDADE
+O nome "Maciel Watermark Studio" e o ícone do Programa são a
+identidade do seu autor, Maciel. A licença GPL não concede direito
+de usar esse nome ou esse ícone para se passar pelo Programa
+original, sugerir endosso do autor ou confundir usuários quanto à
+origem de uma versão modificada. Versões modificadas devem se
+identificar de forma a não serem confundidas com a original.
+
+7. AUSÊNCIA DE GARANTIA
+O Programa é fornecido "como está", sem garantias de qualquer tipo,
+expressas ou implícitas, incluindo garantia de funcionamento
+ininterrupto ou livre de erros, conforme as seções 15 e 16 da GPL e
+nos limites permitidos pela legislação brasileira.
+
+8. LIMITAÇÃO DE RESPONSABILIDADE
+Nos limites da lei, o desenvolvedor não será responsável por danos
+diretos ou indiretos decorrentes do uso ou da impossibilidade de uso
+do Programa, incluindo perda de arquivos. Recomenda-se manter cópias
+de segurança (backup) dos seus arquivos originais antes do
+processamento.
+
+9. ATUALIZAÇÕES E ALTERAÇÕES
+Novas versões do Programa poderão ser disponibilizadas com termos
+atualizados, sempre respeitando a licença GPL do código. O uso
+continuado após a instalação de uma nova versão implica concordância
+com os termos então vigentes.
+
+10. LEI APLICÁVEL
+Estes Termos são regidos pelas leis da República Federativa do
+Brasil. Fica eleito o foro do domicílio do usuário para dirimir
+quaisquer controvérsias, conforme o Código de Defesa do Consumidor
+(Lei nº 8.078/1990), quando aplicável.
+
+CONTATO
+Discord: m4thuza.tv ou m4thusa
+E-mail: matheuzciel@hotmail.com
+
+© 2026 Maciel — Software livre sob a GNU GPL-3.0-or-later.
+Maciel Watermark Studio — feito no Brasil.

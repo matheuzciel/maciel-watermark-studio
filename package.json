@@ -1,0 +1,22 @@
+{
+  "author": "Maciel",
+  "description": "Programa brasileiro para aplicar marca d'água em fotos e vídeos, com processamento 100% local. Empacotamento desktop (Windows) com Electron + NSIS.",
+  "devDependencies": {
+    "@electron/packager": "^18.3.6",
+    "electron": "^33.2.0",
+    "resedit": "^2.0.1"
+  },
+  "name": "maciel-watermark-studio",
+  "scripts": {
+    "build:x64": "npm run package:x64 && npm run installer:x64 && npm run portable:x64",
+    "build:x86": "npm run package:x86 && npm run installer:x86 && npm run portable:x86",
+    "installer:x64": "makensis installer.nsi",
+    "installer:x86": "makensis installer-x86.nsi",
+    "package:x64": "electron-packager app \"Maciel Watermark Studio\" --platform=win32 --arch=x64 --out=dist --overwrite --prune=true && node scripts/prepare-dist.mjs x64",
+    "package:x86": "electron-packager app \"Maciel Watermark Studio\" --platform=win32 --arch=ia32 --out=dist --overwrite --prune=true && node scripts/prepare-dist.mjs x86",
+    "portable:x64": "node scripts/make-portable.mjs x64",
+    "portable:x86": "node scripts/make-portable.mjs x86"
+  },
+  "version": "1.1.0",
+  "license": "GPL-3.0-or-later"
+}
